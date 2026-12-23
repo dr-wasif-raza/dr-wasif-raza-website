@@ -73,7 +73,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
   return (
     <div lang={a.lang}>
       <ReadingProgress />
-      <PageHero breadcrumbs={[{ label: "Home", href: "/" }, { label: "Articles", href: "/articles" }, { label: a.category }]} eyebrow={a.eyebrow ?? `Know your health · ${a.category}${hi ? " · हिन्दी" : ""}`} heading={a.title} subtitle={a.subtitle} compact lang={a.lang}>
+      <PageHero breadcrumbs={[{ label: "Home", href: "/" }, { label: "Articles", href: "/articles" }, { label: a.category }]} eyebrow={a.eyebrow ?? `Medicine, Honestly · ${a.category}${hi ? " · हिन्दी" : ""}`} heading={a.title} subtitle={a.subtitle} compact lang={a.lang}>
         <p className="text-[14px] text-bg/70">
           By Dr. Wasif Raza · {readingTime(a.html)} min read · Reviewed and approved by Dr. Wasif Raza <span className="text-bg/50">[date — added after documented sign-off]</span>
         </p>
