@@ -19,7 +19,7 @@ Lenis smooth scroll (`SmoothScroll.tsx`), `Reveal` for scroll-triggered entrance
 No stock photos. No Montserrat/Poppins. No "best / painless / permanent / guaranteed / only surgeon" claims. Keep "Individual results vary." Sticky Call | WhatsApp | Book bar on mobile. Piles/fissure/fistula stay secondary; colorectal cancer and laparoscopic & robotic lead.
 
 ## Before launch
-1. Patient stories are SAMPLE text (flagged `sample: true`, visible badge). Replace with consented reviews or remove.
+1. Do NOT add patient stories, testimonials, star ratings or review counts (see Round 10).
 2. Article bylines show "[date — added after documented sign-off]" — fill after Dr. Raza signs off each article.
 3. Contact form opens WhatsApp with a prefilled message; wire a backend/form service if a stored callback request is needed.
 4. Set `NEXT_PUBLIC_SITE_URL` to the final domain; add the Google Business Profile link; verify NAP matches GBP character for character.
@@ -84,3 +84,9 @@ UPDATE 16 Nov: the doctor confirmed 14 years — site now says 14 / 14+ everywhe
 - Audited all 13 page templates at 1030px and 375px: no horizontal overflow anywhere, one H1 each, no unequal card rows, no misaligned button rows. Flagged offsets were intentional (card paddings, eyebrow dash, pre-reveal x-offsets).
 - Credentials wall rebuilt as a straight 2×2/4-up grid (was a pinned scroll-driven rail with ±0.6° tilted cards and a blank lead-in screen — read as "up and down").
 - articleSummary() now decodes HTML entities (cards showed raw &#34; codes).
+
+## Round 10 (22 Dec 2026): NMC compliance and homepage fixes (overrides earlier notes)
+- NMC advertising guidelines (6 Oct 2026) do not allow testimonials, even with consent. Removed the home Reviews section, `/patient-stories` (redirects to About), `/api/reviews`, `GOOGLE_RATING` and the "I wish I had come sooner" quote. Do not add them back, whatever the PDF says.
+- Recovery and pain wording on the home page and FAQs is now conditional ("for suitable patients, may...").
+- `CountUp` renders the real number in server HTML. Top bar hospital name fixed. Credentials wall note says the photos are not the certificates.
+- Theatre clips 3 and 4 (open surgery with visible blood, no educational content) were removed from the site and the repo. Two clips remain, so the pinned stage is 240vh.
