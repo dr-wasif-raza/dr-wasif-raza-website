@@ -7,7 +7,6 @@ import Expertise from "@/components/home/Expertise";
 import SymptomChecker from "@/components/home/SymptomChecker";
 import WhyBand from "@/components/home/WhyBand";
 import Credentials from "@/components/home/Credentials";
-import Reviews from "@/components/home/Reviews";
 import GalleryStrip from "@/components/home/GalleryStrip";
 import Numbers from "@/components/home/Numbers";
 import ArticleCard from "@/components/ArticleCard";
@@ -38,7 +37,6 @@ export default function HomePage() {
       <SymptomChecker />
       <WhyBand />
       <Credentials />
-      <Reviews />
       <Theatre />
       <GalleryStrip />
 
