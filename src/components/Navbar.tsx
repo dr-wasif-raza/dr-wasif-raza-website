@@ -163,7 +163,7 @@ export default function Navbar() {
                             animate={{ opacity: 1, y: 0, scale: 1 }}
                             exit={{ opacity: 0, y: 8, scale: 0.98 }}
                             transition={{ duration: 0.22, ease: EASE }}
-                            className="absolute left-1/2 top-full w-[340px] -translate-x-1/2 pt-4"
+                            className="absolute left-1/2 top-full w-[410px] -translate-x-1/2 pt-4"
                           >
                             <div className="overflow-hidden rounded-2xl border border-teal/10 border-t-2 border-t-amber bg-surface p-2 shadow-lift">
                               {g.links.map((l, i) => (
