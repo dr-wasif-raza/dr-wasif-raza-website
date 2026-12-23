@@ -18,6 +18,19 @@ type Params = { slug: string };
 
 const COUNTER: Record<string, { href: string; label: string } | undefined> = {"bawaseer-lakshan-karan-ilaj":{"href":"/articles/piles-vs-fissure-vs-fistula","label":"Read in English"},"piles-vs-fissure-vs-fistula":{"href":"/articles/bawaseer-lakshan-karan-ilaj","label":"हिन्दी में पढ़ें"},"pitt-ki-pathri-ka-operation":{"href":"/articles/gallstones-always-need-surgery","label":"Read in English"},"gallstones-always-need-surgery":{"href":"/articles/pitt-ki-pathri-ka-operation","label":"हिन्दी में पढ़ें"}};
 
+/** Turns web addresses inside a source line (e.g. nice.org.uk/guidance/ng197) into links that open in a new tab. */
+function linkSources(text: string) {
+  return text.split(/((?:[a-z0-9-]+\.)+(?:org\.uk|org|gov)(?:\/[\w/-]*)?)/).map((part, i) =>
+    i % 2 ? (
+      <a key={i} href={`https://${part}`} target="_blank" rel="noopener noreferrer" className="break-words font-semibold text-teal underline underline-offset-2 hover:text-teal-deep">
+        {part}
+      </a>
+    ) : (
+      part
+    ),
+  );
+}
+
 export function generateStaticParams() {
   return ARTICLE_ORDER.map((slug) => ({ slug }));
 }
@@ -97,7 +110,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
               <h2 className="text-[20px]">{hi ? "स्रोत / Sources" : "Sources"}</h2>
               <ol className="mt-3 grid gap-2 pl-5 text-[14px] leading-relaxed text-ink-2 [&>li]:list-decimal">
                 {sources.map((s) => (
-                  <li key={s}>{s}</li>
+                  <li key={s}>{linkSources(s)}</li>
                 ))}
               </ol>
             </Reveal>
