@@ -9,12 +9,10 @@ type Clip = { src: string; poster: string; title: string; text: string; sensitiv
 const CLIPS: Clip[] = [
   { src: "/videos/ot-laparoscopic-1.mp4", poster: "/photos/ot-video-1.webp", title: "Every surgery starts with a checklist", text: "The surgical team at Apollo Medics Lucknow before the operation." },
   { src: "/videos/ot-laparoscopic-2.mp4", poster: "/photos/ot-video-2.webp", title: "Keyhole surgery: the same operation through 5 mm ports", text: "A camera and fine instruments through small cuts." },
-  { src: "/videos/ot-laparoscopic-3.mp4", poster: "/photos/ot-video-3.webp", title: "In the operating theatre", text: "Dr. Raza and the surgical team, Apollo Medics Lucknow.", sensitive: true },
-  { src: "/videos/ot-laparoscopic-4.mp4", poster: "/photos/ot-video-4.webp", title: "The surgical team", text: "Apollo Medics Lucknow operating theatre.", sensitive: true },
 ];
 
 /**
- * "In the operating theatre". Desktop: a pinned stage that moves through the four clips as you scroll; captions and
+ * "In the operating theatre". Desktop: a pinned stage that moves through the two clips as you scroll; captions and
  * progress bars are driven by the same scroll value. Per the PDF's performance rule there is NO autoplay: each clip
  * shows its poster and starts only when the visitor taps play. Phones get a swipe rail with the same behaviour.
  */
@@ -28,7 +26,7 @@ export default function Theatre() {
 
   return (
     <section ref={ref} className="relative bg-teal-deep text-bg" aria-label="In the operating theatre">
-      <div className={`hidden lg:block ${reduce ? "" : "h-[380vh]"}`}>
+      <div className={`hidden lg:block ${reduce ? "" : "h-[240vh]"}`}>
         <div className="sticky top-0 flex h-screen items-center overflow-hidden">
           <div className="mx-auto grid w-full max-w-[1400px] grid-cols-[0.9fr_1.1fr] items-center gap-16 px-10">
             <div>

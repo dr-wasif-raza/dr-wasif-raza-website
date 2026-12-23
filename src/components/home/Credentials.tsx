@@ -31,7 +31,7 @@ export default function Credentials() {
             </Reveal>
           ))}
         </div>
-        <p className="mt-6 text-[13px] text-ink-2">Certificate photographs will replace these once supplied; each will be labelled exactly as the certificate reads.</p>
+        <p className="mt-6 text-[13px] text-ink-2">Photos show convocation and NHS training moments, not the certificates themselves.</p>
       </div>
     </section>
   );
