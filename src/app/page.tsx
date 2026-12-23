@@ -42,7 +42,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-[1400px] px-5 py-20 md:px-10 md:py-28">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <SectionHeading title="MEDICINE, HONESTLY WITH DR WASIF RAZA" />
+          <SectionHeading title="Medicine, Honestly With Dr Wasif Raza" />
           <Link href="/articles" className="btn btn-ghost">
             All articles <span aria-hidden="true">→</span>
           </Link>
