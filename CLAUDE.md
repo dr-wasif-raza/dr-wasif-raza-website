@@ -90,3 +90,7 @@ UPDATE 16 Nov: the doctor confirmed 14 years — site now says 14 / 14+ everywhe
 - Recovery and pain wording on the home page and FAQs is now conditional ("for suitable patients, may...").
 - `CountUp` renders the real number in server HTML. Top bar hospital name fixed. Credentials wall note says the photos are not the certificates.
 - Theatre clips 3 and 4 (open surgery with visible blood, no educational content) were removed from the site and the repo. Two clips remain, so the pinned stage is 240vh.
+
+## Round 11 (23 Dec 2026): Medicine, Honestly naming and canonical domain
+- "Know your health" is now "Medicine, Honestly" everywhere; the home section heading is "MEDICINE, HONESTLY WITH DR WASIF RAZA". The Patient Info menu item is "Blogs" (client's choice).
+- `SITE_URL` defaults to https://www.wasifraza.com, so canonicals, sitemap and JSON-LD use the real domain.
