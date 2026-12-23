@@ -4,7 +4,7 @@ Colorectal & laparoscopic surgeon, Apollo Medics, Lucknow. Next.js 16 (App Route
 
 ## Where things live
 - `src/content/services.ts` — the 14 service pages (copy from the v4 FINAL content PDF, 22 Oct 2026). Each has blocks (`Blocks.tsx` renders them), FAQs, related links, hero image.
-- `src/content/articles.json` — 12 launch articles (HTML bodies + FAQs), extracted from the earlier static site; 2 are Hindi (`lang: "hi"`). Order and Sources live in `src/lib/articles.ts`.
+- `src/content/articles.json` — 13 articles (12 launch articles extracted from the earlier static site, plus the "Medicine, Honestly" series); 2 are Hindi (`lang: "hi"`). Optional `eyebrow` and `subtitle` override the hero lines. Order and Sources live in `src/lib/articles.ts`.
 - `src/content/faqs.ts`, `gallery.ts`, `stories.ts` — FAQ page, gallery items, patient stories.
 - `src/lib/site.ts` — NAP, phone, WhatsApp, OPD, NMC/GMC numbers, nav groups, JSON-LD helpers. `SITE_URL` reads `NEXT_PUBLIC_SITE_URL` (set it on Vercel once the domain is final).
 - `public/photos/*.webp` — real photos supplied by the doctor (WhatsApp, 21 Oct 2026), all under 150 KB.

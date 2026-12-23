@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ArticlesPage() {
   return (
     <>
-      <PageHero breadcrumbs={[{ label: "Home", href: "/" }, { label: "Articles" }]} eyebrow="Know your health" heading="Plain-language articles reviewed by Dr. Wasif Raza." subtitle="Because an informed patient makes better decisions. Twelve launch articles — cancer and robotic surgery first, anorectal conditions last — each with sources and a short FAQ." compact />
+      <PageHero breadcrumbs={[{ label: "Home", href: "/" }, { label: "Articles" }]} eyebrow="Know your health" heading="Plain-language articles reviewed by Dr. Wasif Raza." subtitle="Because an informed patient makes better decisions. Thirteen articles — cancer and robotic surgery first, anorectal conditions last — each with sources and a short FAQ." compact />
       <ArticlesGrid />
       <CtaBand />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd([{ name: "Home", href: "/" }, { name: "Articles", href: "/articles" }])) }} />

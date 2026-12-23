@@ -9,6 +9,7 @@ const ART: Record<string, string> = {
   Hernia: "/illustrations/hernia-v2.webp",
   Gallbladder: "/illustrations/gallbladder-v2.webp",
   "Piles, Fissure & Fistula": "/illustrations/anorectal-v2.webp",
+  "Surgical Insights & Healthcare": "/illustrations/second-opinion-v2.webp",
 };
 
 const ICONS: Record<string, React.ReactNode> = {
@@ -17,6 +18,7 @@ const ICONS: Record<string, React.ReactNode> = {
   Hernia: <HerniaIcon />,
   Gallbladder: <GallIcon />,
   "Piles, Fissure & Fistula": <ColonIcon />,
+  "Surgical Insights & Healthcare": <InsightIcon />,
 };
 
 export default function ArticleCard({ a, index = 0, number }: { a: Article; index?: number; number?: number }) {
@@ -54,6 +56,14 @@ function ColonIcon() {
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M6 4v9a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H9" />
       <path d="M9 20v-4M15 20v-4" />
+    </svg>
+  );
+}
+function InsightIcon() {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 5h16v11h-8l-4 4v-4H4z" />
+      <path d="M8 9h8M8 12h5" />
     </svg>
   );
 }

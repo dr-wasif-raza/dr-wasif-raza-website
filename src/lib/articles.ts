@@ -4,6 +4,9 @@ export type Article = {
   slug: string;
   lang: string;
   title: string;
+  /** Replaces the default "Know your health · category" line above the title. */
+  eyebrow?: string;
+  subtitle?: string;
   meta: string;
   category: string;
   serviceLink: string | null;
@@ -20,6 +23,7 @@ export const ARTICLE_ORDER = [
   "colostomy-bag-rectal-cancer",
   "blood-in-stool-piles-or-serious",
   "what-happens-during-colonoscopy",
+  "not-every-patient-needs-surgery",
   "hernia-go-away-without-surgery",
   "gallstones-always-need-surgery",
   "pitt-ki-pathri-ka-operation",
@@ -33,7 +37,7 @@ const data = raw as Record<string, Article>;
 export const ARTICLES: Article[] = ARTICLE_ORDER.map((s) => data[s]).filter(Boolean);
 export const ARTICLE_BY_SLUG = data;
 
-export const ARTICLE_CATEGORIES = ["All", "Colorectal Cancer", "Laparoscopic Surgery", "Hernia", "Gallbladder", "Piles, Fissure & Fistula", "Hindi"] as const;
+export const ARTICLE_CATEGORIES = ["All", "Colorectal Cancer", "Laparoscopic Surgery", "Hernia", "Gallbladder", "Piles, Fissure & Fistula", "Surgical Insights & Healthcare", "Hindi"] as const;
 
 /** Reading time from the stripped text, ~200 wpm. */
 export function readingTime(html: string) {
@@ -54,6 +58,11 @@ export function articleSummary(a: Article) {
 
 /** Evidence sources per article (from the v4 launch set). Rendered as a "Sources" block for E-E-A-T. */
 export const SOURCES: Record<string, string[]> = {
+  "not-every-patient-needs-surgery": [
+    "NICE Guideline NG197 — Shared decision making (2021). nice.org.uk/guidance/ng197",
+    "NICE Clinical Guideline CG188 — Gallstone disease: diagnosis and management (2014). nice.org.uk/guidance/cg188",
+    "Yeow M et al. Watchful waiting to surgery in men with mildly symptomatic or asymptomatic inguinal hernia: an individual participant data meta-analysis of long-term follow-up of randomized controlled trials. Hernia 2024;28:1909–1914. pubmed.ncbi.nlm.nih.gov/39046678",
+  ],
   "colon-cancer-vs-rectal-cancer": [
     "NCCN Clinical Practice Guidelines in Oncology — Colon Cancer and Rectal Cancer (current versions, nccn.org).",
     "Glynne-Jones R et al. Rectal cancer: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol 2017;28(suppl 4):iv22–iv40.",

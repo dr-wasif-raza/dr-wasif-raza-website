@@ -60,7 +60,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
   return (
     <div lang={a.lang}>
       <ReadingProgress />
-      <PageHero breadcrumbs={[{ label: "Home", href: "/" }, { label: "Articles", href: "/articles" }, { label: a.category }]} eyebrow={`Know your health · ${a.category}${hi ? " · हिन्दी" : ""}`} heading={a.title} compact lang={a.lang}>
+      <PageHero breadcrumbs={[{ label: "Home", href: "/" }, { label: "Articles", href: "/articles" }, { label: a.category }]} eyebrow={a.eyebrow ?? `Know your health · ${a.category}${hi ? " · हिन्दी" : ""}`} heading={a.title} subtitle={a.subtitle} compact lang={a.lang}>
         <p className="text-[14px] text-bg/70">
           By Dr. Wasif Raza · {readingTime(a.html)} min read · Reviewed and approved by Dr. Wasif Raza <span className="text-bg/50">[date — added after documented sign-off]</span>
         </p>
@@ -69,7 +69,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
       <section className="mx-auto grid max-w-[1400px] grid-cols-[minmax(0,1fr)] gap-12 px-5 py-14 md:px-10 md:py-20 lg:grid-cols-[minmax(0,1fr)_320px]">
         <article>
           <ArticleReader lang={a.lang} counterpart={COUNTER[a.slug]}>
-            <Reveal y={16} className={`prose-wr ${hi ? "font-hindi" : ""}`} dangerouslySetInnerHTML={{ __html: a.html }} />
+            <Reveal y={16} amount={0.01} className={`prose-wr ${hi ? "font-hindi" : ""}`} dangerouslySetInnerHTML={{ __html: a.html }} />
           </ArticleReader>
 
           {a.faqs.length > 0 && (
