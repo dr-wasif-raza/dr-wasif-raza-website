@@ -101,7 +101,7 @@ export default function Navbar() {
               </a>
             </div>
             <div className="hidden items-center gap-3 md:flex">
-              <span>{HOSPITAL.replace(" Superspeciality Hospitals", " Medics")}, Lucknow</span>
+              <span>{HOSPITAL.replace(" Superspeciality Hospitals", "")}, Lucknow</span>
               <span className="text-bg/40">·</span>
               <span>{OPD}</span>
             </div>

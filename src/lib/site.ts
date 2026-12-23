@@ -14,9 +14,6 @@ export const NMC = "08-33828";
 export const GMC = "7555694";
 /** Google Maps listing "Dr Wasif Raza – Colorectal & General Surgeon" (place CID). */
 export const MAPS_LINK = "https://maps.google.com/?cid=3084555660444796987";
-/** Google Business Profile: "Dr Wasif Raza – Colorectal & General Surgeon" — rating as seen on 22 Oct 2026. Update when it changes. */
-export const GOOGLE_RATING = { score: "5.0", count: 218 };
-export const GBP_REVIEW_LINK = "https://www.google.com/search?q=dr+wasif+raza+colorectal+%26+general+surgeon+lucknow+reviews";
 export const MAPS_EMBED =
   "https://www.google.com/maps?q=Apollo+Medics+Superspeciality+Hospitals,+Sector+B,+LDA+Colony,+Kanpur+Road,+Lucknow&output=embed";
 export const CREDENTIALS = "MBBS · MS · MCh (Colon & Rectal Surgery) · FRCS (UK) · FACS (USA)";
@@ -57,9 +54,8 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     label: "Patient Info",
     links: [
-      { href: "/patient-stories", label: "Patient Stories" },
       { href: "/gallery", label: "Gallery" },
-      { href: "/articles", label: "Articles / Blog" },
+      { href: "/articles", label: "Medicine, Honestly with Dr Wasif Raza" },
       { href: "/faqs", label: "FAQs" },
     ],
   },

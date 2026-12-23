@@ -10,14 +10,12 @@ export default function CountUp({ value, className, duration = 1500 }: { value: 
     return m ? { prefix: m[1], target: parseInt(m[2], 10), suffix: m[3] } : null;
   }, [value]);
   const target = parsed?.target ?? 0;
-  const [n, setN] = useState(0);
+  // Start at the real value so the server HTML (search engines, slow phones, no JS) never shows 0.
+  const [n, setN] = useState(target);
 
   useEffect(() => {
     if (!visible || !parsed) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setN(target);
-      return;
-    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let raf = 0;
     const start = performance.now();
     const tick = (now: number) => {

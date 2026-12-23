@@ -125,7 +125,7 @@ export default function BookingForm() {
           </button>
         )}
       </div>
-      <p className="mt-4 text-center text-[12.5px] text-ink-2">By sending you agree to be contacted about your appointment. No medical advice is given over this form.</p>
+      <p className="mt-4 text-center text-[12.5px] text-ink-2">By sending this form, you agree to be contacted by our team about your appointment. No medical advice is given over this form.</p>
     </form>
   );
 }

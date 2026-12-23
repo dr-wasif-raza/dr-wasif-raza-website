@@ -7,7 +7,6 @@ import Expertise from "@/components/home/Expertise";
 import SymptomChecker from "@/components/home/SymptomChecker";
 import WhyBand from "@/components/home/WhyBand";
 import Credentials from "@/components/home/Credentials";
-import Reviews from "@/components/home/Reviews";
 import GalleryStrip from "@/components/home/GalleryStrip";
 import Numbers from "@/components/home/Numbers";
 import ArticleCard from "@/components/ArticleCard";
@@ -38,13 +37,12 @@ export default function HomePage() {
       <SymptomChecker />
       <WhyBand />
       <Credentials />
-      <Reviews />
       <Theatre />
       <GalleryStrip />
 
       <section className="mx-auto max-w-[1400px] px-5 py-20 md:px-10 md:py-28">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <SectionHeading title="Know Your Health" />
+          <SectionHeading title="MEDICINE, HONESTLY WITH DR WASIF RAZA" />
           <Link href="/articles" className="btn btn-ghost">
             All articles <span aria-hidden="true">→</span>
           </Link>

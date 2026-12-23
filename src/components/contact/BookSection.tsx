@@ -22,8 +22,8 @@ export default function BookSection({ id = "book" }: { id?: string }) {
           <p className="flex items-center gap-3 text-[12.5px] font-semibold uppercase tracking-[0.2em] text-teal">
             <span className="h-px w-7 bg-amber" /> Book your consultation
           </p>
-          <h2 className="mt-4 text-[clamp(21px,2.6vw,32px)]">“I wish I had come sooner.”</h2>
-          <p className="mt-2 text-[16px] text-ink-2">The most common thing patients say after their first visit.</p>
+          <h2 className="mt-4 text-[clamp(21px,2.6vw,32px)]">Speak to Dr. Wasif Raza about your symptoms</h2>
+          <p className="mt-2 text-[16px] text-ink-2">Please bring any reports, scans or prescriptions you already have.</p>
 
           <div className="mt-7 flex items-start gap-3">
             <MapPin />
