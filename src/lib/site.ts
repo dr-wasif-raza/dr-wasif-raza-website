@@ -55,7 +55,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Patient Info",
     links: [
       { href: "/gallery", label: "Gallery" },
-      { href: "/articles", label: "Blogs" },
+      { href: "/articles", label: "MEDICINE, HONESTLY WITH DR WASIF RAZA Blogs" },
       { href: "/faqs", label: "FAQs" },
     ],
   },
