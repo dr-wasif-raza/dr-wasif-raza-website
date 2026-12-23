@@ -153,7 +153,7 @@ export default async function ServicePage({ params }: { params: Promise<Params> 
           <div className="mx-auto max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
             <Reveal y={14}>
               <p className="text-[12.5px] font-semibold uppercase tracking-[0.2em] text-teal">Read more</p>
-              <h2 className="mt-3 text-[clamp(21px,2.4vw,29px)]">Know your health</h2>
+              <h2 className="mt-3 text-[clamp(21px,2.4vw,29px)]">Medicine, Honestly</h2>
             </Reveal>
             <div className="mt-10 grid gap-5 md:grid-cols-3">
               {articles.map((a, i) => (
