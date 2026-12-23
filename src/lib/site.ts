@@ -1,4 +1,4 @@
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-wasif-raza.vercel.app";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.wasifraza.com";
 export const SITE_NAME = "Dr. Wasif Raza";
 export const TAGLINE = "Colorectal & Laparoscopic Surgeon, Lucknow";
 export const PHONE_DISPLAY = "+91 92780 72150";
@@ -55,7 +55,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Patient Info",
     links: [
       { href: "/gallery", label: "Gallery" },
-      { href: "/articles", label: "Medicine, Honestly with Dr Wasif Raza" },
+      { href: "/articles", label: "Blogs" },
       { href: "/faqs", label: "FAQs" },
     ],
   },

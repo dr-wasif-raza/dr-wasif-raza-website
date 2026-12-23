@@ -4,7 +4,7 @@ export type Article = {
   slug: string;
   lang: string;
   title: string;
-  /** Replaces the default "Know your health · category" line above the title. */
+  /** Replaces the default "Medicine, Honestly · category" line above the title. */
   eyebrow?: string;
   subtitle?: string;
   meta: string;
